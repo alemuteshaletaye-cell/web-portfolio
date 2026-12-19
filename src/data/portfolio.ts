@@ -1,3 +1,6 @@
+const assetUrl = (relativePath: string): string =>
+  `${import.meta.env.BASE_URL}${relativePath.replace(/^\/+/, '')}`;
+
 export const BRAND = {
   legalName: 'Teshale Taye Alemu',
   displayName: 'Teshale Taye',
@@ -9,7 +12,7 @@ export const BRAND = {
   email: 'teshaletayealemu@gmail.com',
   location: 'Addis Ababa, Ethiopia',
   locationAm: 'አዲስ አበባ፣ ኢትዮጵያ',
-  defaultPortrait: '/assets/aistudio/Gemini_Generated_Image_1c304a01ecbbcd33_fbe95139.png',
+  defaultPortrait: assetUrl('assets/aistudio/Gemini_Generated_Image_1c304a01ecbbcd33_fbe95139.png'),
   ecommerceDemoUrl: 'https://alemuteshaletaye-cell.github.io/new/',
   ecommerceDemoLabel: 'alemuteshaletaye-cell.github.io/new',
   deploymentNote:
@@ -19,27 +22,27 @@ export const BRAND = {
 // Cleanly cropped showcase media from your real apps (status bar, hotspot badge & Chrome bar removed).
 // Alternating ultra-light looping clips (.mp4) and crisp app stills (.jpg) for fast mobile scrolling.
 export const MARQUEE_IMAGES: string[] = [
-  '/videos/clean/reel-moments-1.mp4',
-  '/videos/clean/poster-luka.jpg',
-  '/videos/clean/reel-darik-1.mp4',
-  '/videos/clean/still-moments-pos.jpg',
-  '/videos/clean/reel-luka-1.mp4',
-  '/videos/clean/still-darik-splash.jpg',
-  '/videos/clean/reel-moments-2.mp4',
-  '/videos/clean/still-luka-hero.jpg',
-  '/videos/clean/reel-darik-2.mp4',
-  '/videos/clean/still-moments-report.jpg',
-  '/videos/clean/reel-luka-2.mp4',
-  '/videos/clean/poster-darik.jpg',
-  '/videos/clean/reel-luka-1.mp4',
-  '/videos/clean/poster-moments.jpg',
-  '/videos/clean/reel-moments-1.mp4',
-  '/videos/clean/still-darik-menu.jpg',
-  '/videos/clean/reel-darik-1.mp4',
-  '/videos/clean/still-luka-menu.jpg',
-  '/videos/clean/reel-moments-2.mp4',
-  '/videos/clean/still-darik-splash.jpg',
-  '/videos/clean/reel-luka-2.mp4',
+  assetUrl('videos/clean/reel-moments-1.mp4'),
+  assetUrl('videos/clean/poster-luka.jpg'),
+  assetUrl('videos/clean/reel-darik-1.mp4'),
+  assetUrl('videos/clean/still-moments-pos.jpg'),
+  assetUrl('videos/clean/reel-luka-1.mp4'),
+  assetUrl('videos/clean/still-darik-splash.jpg'),
+  assetUrl('videos/clean/reel-moments-2.mp4'),
+  assetUrl('videos/clean/still-luka-hero.jpg'),
+  assetUrl('videos/clean/reel-darik-2.mp4'),
+  assetUrl('videos/clean/still-moments-report.jpg'),
+  assetUrl('videos/clean/reel-luka-2.mp4'),
+  assetUrl('videos/clean/poster-darik.jpg'),
+  assetUrl('videos/clean/reel-luka-1.mp4'),
+  assetUrl('videos/clean/poster-moments.jpg'),
+  assetUrl('videos/clean/reel-moments-1.mp4'),
+  assetUrl('videos/clean/still-darik-menu.jpg'),
+  assetUrl('videos/clean/reel-darik-1.mp4'),
+  assetUrl('videos/clean/still-luka-menu.jpg'),
+  assetUrl('videos/clean/reel-moments-2.mp4'),
+  assetUrl('videos/clean/still-darik-splash.jpg'),
+  assetUrl('videos/clean/reel-luka-2.mp4'),
 ];
 
 export const ABOUT_DECORATIONS = {
@@ -280,10 +283,10 @@ export const PROJECTS: ProjectItem[] = [
     externalLabel: 'momentscafeET',
     year: '2025–2026',
     location: 'Addis Ababa, Ethiopia',
-    col1Image1: '/videos/clean/still-moments-pos.jpg',
-    col1Image2: '/videos/clean/still-moments-report.jpg',
-    col2Image: '/videos/clean/poster-moments.jpg',
-    col2Video: '/videos/clean/moments-full.mp4',
+    col1Image1: assetUrl('videos/clean/still-moments-pos.jpg'),
+    col1Image2: assetUrl('videos/clean/still-moments-report.jpg'),
+    col2Image: assetUrl('videos/clean/poster-moments.jpg'),
+    col2Video: assetUrl('videos/clean/moments-full.mp4'),
     highlights: [
       {
         label: 'Kitchen & Table Grid',
@@ -338,10 +341,10 @@ export const PROJECTS: ProjectItem[] = [
     externalLabel: 'lukacoffee',
     year: '2025–2026',
     location: 'Addis Ababa, Ethiopia',
-    col1Image1: '/videos/clean/still-luka-menu.jpg',
-    col1Image2: '/videos/clean/still-luka-hero.jpg',
-    col2Image: '/videos/clean/poster-luka.jpg',
-    col2Video: '/videos/clean/luka-full.mp4',
+    col1Image1: assetUrl('videos/clean/still-luka-menu.jpg'),
+    col1Image2: assetUrl('videos/clean/still-luka-hero.jpg'),
+    col2Image: assetUrl('videos/clean/poster-luka.jpg'),
+    col2Video: assetUrl('videos/clean/luka-full.mp4'),
     highlights: [
       {
         label: 'Hero Promotions',
@@ -396,10 +399,10 @@ export const PROJECTS: ProjectItem[] = [
     externalLabel: 'DAROK-FULL',
     year: '2025–2026',
     location: 'Addis Ababa, Ethiopia',
-    col1Image1: '/videos/clean/still-darik-splash.jpg',
-    col1Image2: '/videos/clean/still-darik-menu.jpg',
-    col2Image: '/videos/clean/poster-darik.jpg',
-    col2Video: '/videos/clean/darik-full.mp4',
+    col1Image1: assetUrl('videos/clean/still-darik-splash.jpg'),
+    col1Image2: assetUrl('videos/clean/still-darik-menu.jpg'),
+    col2Image: assetUrl('videos/clean/poster-darik.jpg'),
+    col2Video: assetUrl('videos/clean/darik-full.mp4'),
     highlights: [
       {
         label: 'Role-Based Access',
