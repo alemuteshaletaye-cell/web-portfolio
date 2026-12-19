@@ -12,6 +12,7 @@ import { ProjectPreviewModal } from './components/ProjectPreviewModal';
 import { ContactModal } from './components/ContactModal';
 import { LeadRadarModal } from './components/LeadRadarModal';
 import { ScrollProgressBar } from './components/ScrollProgressBar';
+import { BusinessCardQRModal } from './components/BusinessCardQRModal';
 
 export default function App() {
   const [selectedProject, setSelectedProject] = useState<ProjectItem | null>(null);
@@ -19,6 +20,7 @@ export default function App() {
   const [contactTab, setContactTab] = useState<'contact' | 'pricing'>('contact');
   const [prefillProject, setPrefillProject] = useState<string | null>(null);
   const [leadRadarOpen, setLeadRadarOpen] = useState(false);
+  const [qrOpen, setQrOpen] = useState(false);
 
   const openContact = (projectTitle?: string) => {
     setContactTab('contact');
@@ -57,6 +59,7 @@ export default function App() {
             onOpenLeadRadar={() => setLeadRadarOpen(true)}
             onOpenContact={() => openContact()}
             onOpenPricing={openPricing}
+            onOpenQR={() => setQrOpen(true)}
           />
 
           <ProjectPreviewModal
@@ -79,6 +82,11 @@ export default function App() {
           <LeadRadarModal
             isOpen={leadRadarOpen}
             onClose={() => setLeadRadarOpen(false)}
+          />
+
+          <BusinessCardQRModal
+            isOpen={qrOpen}
+            onClose={() => setQrOpen(false)}
           />
         </main>
       </MotionConfig>

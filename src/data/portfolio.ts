@@ -13,6 +13,8 @@ export const BRAND = {
   location: 'Addis Ababa, Ethiopia',
   locationAm: 'አዲስ አበባ፣ ኢትዮጵያ',
   defaultPortrait: assetUrl('assets/aistudio/Gemini_Generated_Image_1c304a01ecbbcd33_fbe95139.png'),
+  portfolioUrl: 'https://alemuteshaletaye-cell.github.io/web-portfolio/',
+  portfolioDisplayUrl: 'alemuteshaletaye-cell.github.io/web-portfolio',
   ecommerceDemoUrl: 'https://alemuteshaletaye-cell.github.io/new/',
   ecommerceDemoLabel: 'alemuteshaletaye-cell.github.io/new',
   deploymentNote:

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Phone, Mail, MapPin, Radar, ArrowUpRight, Globe } from 'lucide-react';
+import { Phone, Mail, MapPin, Radar, ArrowUpRight, Globe, QrCode } from 'lucide-react';
 import { BRAND } from '../data/portfolio';
 import { useLanguage } from '../context/LanguageContext';
 import { UI_COPY, pickText } from '../data/bilingual';
@@ -8,9 +8,10 @@ interface FooterProps {
   onOpenLeadRadar: () => void;
   onOpenContact: () => void;
   onOpenPricing: () => void;
+  onOpenQR: () => void;
 }
 
-export function Footer({ onOpenLeadRadar, onOpenContact, onOpenPricing }: FooterProps) {
+export function Footer({ onOpenLeadRadar, onOpenContact, onOpenPricing, onOpenQR }: FooterProps) {
   const { lang, toggleLang, isAmharic } = useLanguage();
   const copy = UI_COPY[lang];
   const year = new Date().getFullYear();
@@ -59,6 +60,14 @@ export function Footer({ onOpenLeadRadar, onOpenContact, onOpenPricing }: Footer
           >
             <Globe className="h-3.5 w-3.5" />
             <span>{copy.switchLangLabel}</span>
+          </button>
+          <button
+            type="button"
+            onClick={onOpenQR}
+            className="inline-flex cursor-pointer items-center gap-2 rounded-full border border-[#D7E2EA]/35 bg-[#D7E2EA]/[0.06] px-5 py-2.5 text-xs font-medium text-[#D7E2EA] whitespace-nowrap transition-colors duration-200 hover:border-white hover:bg-[#D7E2EA]/14"
+          >
+            <QrCode className="h-3.5 w-3.5" />
+            <span>{copy.qrCardBtn}</span>
           </button>
           <button
             type="button"
